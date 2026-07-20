@@ -1,0 +1,6 @@
+{
+  "name": "Uber India Clone",
+  "description": "Interactive ride-sharing application with real-time driver tracking across Indian cities, featuring dynamic pricing and UPI/wallet integrated payment simulation in Indian Rupees (₹).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
